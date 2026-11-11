@@ -1,0 +1,6 @@
+[project]
+name = "etf-assistant"
+version = "0.1.0"
+description = "ETF Text-to-SQL and structured output experiments"
+requires-python = ">=3.12,<3.13"
+dependencies = ["gradio>=5.34,<6", "langchain>=0.3.25,<0.4", "langchain-openai>=0.3.21,<0.4", "langchain-community>=0.3.24,<0.4", "langgraph>=0.4.8,<0.5", "python-dotenv>=1,<2", "sqlalchemy>=2,<3", "mcp>=1,<2"]

@@ -1,0 +1,15 @@
+[project]
+name = "document-parsing"
+version = "0.1.0"
+description = "OCR, layout model selection and quality metrics"
+requires-python = ">=3.12,<3.13"
+dependencies = []
+
+[project.optional-dependencies]
+render = ["pillow>=11,<12"]
+
+[dependency-groups]
+dev = ["pytest>=8,<9"]
+
+[tool.pytest.ini_options]
+pythonpath = ["python", "."]

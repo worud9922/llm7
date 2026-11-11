@@ -1,0 +1,15 @@
+[project]
+name = "legal-graph-rag"
+version = "0.1.0"
+description = "Article references, version differences and graph integration"
+requires-python = ">=3.12,<3.13"
+dependencies = []
+
+[project.optional-dependencies]
+monitoring = ["langfuse>=3,<4"]
+
+[dependency-groups]
+dev = ["pytest>=8,<9"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]

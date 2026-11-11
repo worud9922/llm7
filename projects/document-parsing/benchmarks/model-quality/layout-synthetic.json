@@ -1,0 +1,126 @@
+{
+  "schema_version": 1,
+  "name": "synthetic_shapes_and_fruit",
+  "width": 1200,
+  "height": 1500,
+  "blocks": [
+    {
+      "id": "document_title",
+      "kind": "text",
+      "type": "Title",
+      "bbox": [
+        60,
+        50,
+        830,
+        125
+      ],
+      "font_size": 58,
+      "bold": true,
+      "lines": [
+        "Synthetic Layout Sample"
+      ]
+    },
+    {
+      "id": "summary",
+      "kind": "text",
+      "type": "Text",
+      "bbox": [
+        70,
+        210,
+        890,
+        390
+      ],
+      "font_size": 31,
+      "bold": false,
+      "lines": [
+        "A blue cube sits beside a red sphere.",
+        "The sample includes text and a small table.",
+        "All labels and values are fictional.",
+        "No real records are represented."
+      ]
+    },
+    {
+      "id": "results_header",
+      "kind": "text",
+      "type": "Section-header",
+      "bbox": [
+        70,
+        500,
+        390,
+        555
+      ],
+      "font_size": 38,
+      "bold": true,
+      "lines": [
+        "Example Fruit Counts"
+      ]
+    },
+    {
+      "id": "results_table",
+      "kind": "table",
+      "type": "Table",
+      "bbox": [
+        70,
+        620,
+        1130,
+        1050
+      ],
+      "font_size": 28,
+      "bold": false,
+      "rows": [
+        [
+          "Fruit",
+          "Color",
+          "Count"
+        ],
+        [
+          "Apple",
+          "Red",
+          "3"
+        ],
+        [
+          "Pear",
+          "Green",
+          "4"
+        ],
+        [
+          "Lemon",
+          "Yellow",
+          "2"
+        ]
+      ]
+    },
+    {
+      "id": "table_caption",
+      "kind": "text",
+      "type": "Caption",
+      "bbox": [
+        70,
+        1080,
+        610,
+        1120
+      ],
+      "font_size": 25,
+      "bold": false,
+      "lines": [
+        "Table 1. Fictional fruit examples."
+      ]
+    },
+    {
+      "id": "page_footer",
+      "kind": "text",
+      "type": "Page-footer",
+      "bbox": [
+        70,
+        1410,
+        480,
+        1445
+      ],
+      "font_size": 22,
+      "bold": false,
+      "lines": [
+        "Synthetic sample | Page 1"
+      ]
+    }
+  ]
+}

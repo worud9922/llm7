@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "source_version": "llm7-synthetic-v1",
+  "cases": [
+    {
+      "id": "synthetic_english",
+      "language": "eng",
+      "synthetic_lines": [
+        "The blue cube is beside the red sphere.",
+        "This image contains fictional sample text."
+      ],
+      "reference": "The blue cube is beside the red sphere. This image contains fictional sample text."
+    }
+  ]
+}
